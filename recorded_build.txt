@@ -1,0 +1,135 @@
+The Anchored Ring: Lean 4 build record, 2 December 2026
+Lean 4.19.0; mathlib at commit c44e0c8ee63ca166450922a373c7409c5d26b00b (the commit pinned in lakefile.lean).
+Every project file was compiled with lean, in dependency order, against compiled mathlib modules of that commit;
+Check.lean prints the main statements and the axioms each depends on.
+
+Lean (version 4.19.0, commit 6caaee842e94, Release)
+Checking lakefile.lean
+Checking AnchoredRing/Words.lean
+Checking AnchoredRing/Attainment.lean
+Checking AnchoredRing/Countdown.lean
+Checking IndexedRing/Walk.lean
+Checking IndexedRing/Exchange.lean
+IndexedRing/Exchange.lean:207:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.front_score':
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+IndexedRing/Exchange.lean:209:69: warning: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+IndexedRing/Exchange.lean:209:69: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+IndexedRing/Exchange.lean:211:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.back_score':
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+IndexedRing/Exchange.lean:213:68: warning: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+IndexedRing/Exchange.lean:213:68: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+IndexedRing/Exchange.lean:290:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+IndexedRing/Exchange.lean:298:96: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+IndexedRing/Exchange.lean:306:83: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+IndexedRing/Exchange.lean:313:98: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Checking IndexedRing/Component.lean
+IndexedRing/Component.lean:27:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.depth_iter':
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+IndexedRing/Component.lean:87:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.demanded_depth_le':
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+IndexedRing/Component.lean:93:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.horizon_mono':
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+IndexedRing/Component.lean:118:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.transient_predecessor':
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking IndexedRing/NormalForm.lean
+IndexedRing/NormalForm.lean:126:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.cross_depth_one':
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking IndexedRing/Translation.lean
+IndexedRing/Translation.lean:138:0: warning: automatically included section variable(s) unused in theorem 'IndexedRing.cost_add':
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking IndexedRing.lean
+Checking AnchoredRing/Components.lean
+Checking AnchoredRing.lean
+Checking Check.lean
+@AnchoredRing.hierarchical_lower : ∀ {Y : Type u_1} [inst : Fintype Y] (A : AnchoredRing.Host Y)
+  (a : AnchoredRing.Quota Y) (H : ℕ),
+  AnchoredRing.Meets A.toArrangement a →
+    ∀ (k : ℕ) (w : AnchoredRing.Word Y (k + 1)), AnchoredRing.bound a H k w ≤ A.count w
+@AnchoredRing.hierarchical_attainment : ∀ {Y : Type u_1} [inst : Fintype Y] (a : AnchoredRing.Quota Y) (H : ℕ),
+  (∀ (k : ℕ), H < k → ∀ (w : AnchoredRing.Word Y (k + 1)), a k w = 0) →
+    (∃ k w, 0 < a k w) →
+      ∃ A,
+        AnchoredRing.Meets A.toArrangement a ∧
+          ∀ (x : Y), A.count (AnchoredRing.letter x) = AnchoredRing.bound a H 0 (AnchoredRing.letter x)
+@AnchoredRing.hierarchical_zero : ∀ {Y : Type u_1} [inst : Fintype Y] (a : AnchoredRing.Quota Y) (H : ℕ),
+  (∀ (k : ℕ) (w : AnchoredRing.Word Y (k + 1)), a k w = 0) →
+    (∀ (k : ℕ) (w : AnchoredRing.Word Y (k + 1)), AnchoredRing.bound a H k w = 0) ∧
+      ∀ (A : AnchoredRing.Host Y),
+        ∃ x, AnchoredRing.bound a H 0 (AnchoredRing.letter x) < A.count (AnchoredRing.letter x)
+'AnchoredRing.bound_step' depends on axioms: [propext, Quot.sound]
+'AnchoredRing.bound_zero_above_support' depends on axioms: [propext, Quot.sound]
+'AnchoredRing.Arrangement.count_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.Arrangement.count_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.hierarchical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.hierarchical_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.hierarchical_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@AnchoredRing.least_supply_requirements : ∀ {Y : Type u_1} [inst : Fintype Y] [inst_1 : DecidableEq Y] (f : Y → Y)
+  (D : Finset (AnchoredRing.Requirement Y)),
+  D.Nonempty →
+    let E := AnchoredRing.plain f (AnchoredRing.exactQuota D) (D.sup AnchoredRing.Requirement.horizon + 1) 0;
+    (∃ A, AnchoredRing.MeetsRequirements A.toArrangement f D ∧ ∀ (x : Y), A.count (AnchoredRing.letter x) = E x) ∧
+      ∀ (A : AnchoredRing.Host Y),
+        AnchoredRing.MeetsRequirements A.toArrangement f D → ∀ (x : Y), E x ≤ A.count (AnchoredRing.letter x)
+'AnchoredRing.good_iff_occurs' depends on axioms: [propext, Quot.sound]
+'AnchoredRing.plain_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.orbit_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.least_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.least_supply_requirements' depends on axioms: [propext, Classical.choice, Quot.sound]
+@AnchoredRing.Graph.componentData : {V : Type u_1} →
+  [inst : Fintype V] →
+    (f : V → V) → (c : AnchoredRing.Graph.Component f) → IndexedRing.ComponentData (AnchoredRing.Graph.next f c)
+@AnchoredRing.Graph.component_normal_form : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (f : V → V)
+  (c : AnchoredRing.Graph.Component f) (T : ℕ) (d : AnchoredRing.Graph.Vertex f c → ℕ)
+  (F : IndexedRing.Family (AnchoredRing.Graph.Vertex f c)),
+  IndexedRing.HorizonOK (AnchoredRing.Graph.componentData f c) d T →
+    IndexedRing.meets (AnchoredRing.Graph.next f c) d F →
+      ∃ G,
+        IndexedRing.dom (AnchoredRing.Graph.next f c) T G F ∧
+          List.length G ≤ List.length F ∧ IndexedRing.Normal (AnchoredRing.Graph.componentData f c) T d G
+'AnchoredRing.Graph.depth_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.Graph.depth_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.Graph.depth_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.Graph.componentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.Graph.component_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchoredRing.Graph.component_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedRing.coordinatewise_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedRing.inventory_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedRing.minimum_translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build passed.

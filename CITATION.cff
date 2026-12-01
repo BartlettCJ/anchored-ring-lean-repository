@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "This is the formal proof for a paper. Please cite the paper by its DOI."
+type: software
+title: "The Anchored Ring: the Lean 4 proofs"
+authors:
+  - family-names: Bartlett
+    given-names: Chris
+    orcid: "https://orcid.org/0009-0001-3323-0131"
+license: MIT
+repository-code: "https://github.com/BartlettCJ/anchored-ring-lean-repository"
+keywords:
+  - Lean 4
+  - formal verification
+  - functional graphs
+  - circular words
+  - least supply
+preferred-citation:
+  type: article
+  title: "The Anchored Ring: Least Supplies, Best Hosts and Random Arrangements"
+  authors:
+    - family-names: Bartlett
+      given-names: Chris
+      orcid: "https://orcid.org/0009-0001-3323-0131"
+  version: "1.0"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.24731159"
+  url: "https://doi.org/10.5281/zenodo.24731159"

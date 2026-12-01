@@ -1,0 +1,16 @@
+# Builds the proof on GitHub's own machines whenever the repository changes: installs the Lean version named in
+# lean-toolchain, fetches mathlib's compiled files at the commit fixed in lake-manifest.json, and runs `lake build`,
+# which compiles every file and Check.lean (the statement and its axioms appear in the log).
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
